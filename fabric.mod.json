@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "kivi",
+  "version": "${version}",
+  "name": "KIVI CLIENT",
+  "description": "KIVI CLIENT: a custom client with a modular ClickGUI, HUD and quality-of-life modules.",
+  "authors": ["KIVI"],
+  "license": "All-Rights-Reserved",
+  "icon": "assets/kivi/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.kivi.client.KiviClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
